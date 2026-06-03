@@ -10,9 +10,9 @@
 
 | Tamaño de muestra | Tiempo Inserción | Tiempo QuickSort | Algoritmo más rápido | Observación |
 |---|---|---|---|---|
-| 10.001 |  |  |  |  |
-| 50.001 |  |  |  |  |
-| 100.001 |  |  |  |  |
+| 10.001 |  3.9273 |11.1378  | Insercion |trabaja mas rapido porque no hace comparaciones innecesarias  |
+| 50.001 | 23.9264 | 119.4177 | insercion | ordena de manera eficiente   |
+| 100.001 |  |  | insercion |  |
 
 ## Análisis requerido
 
